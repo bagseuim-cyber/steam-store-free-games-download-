@@ -1,0 +1,15 @@
+html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>My Phishing Site</title>
+    <!-- 나중에 Cloudflare를 연결하면 여기에 HTTPS 설정이 자동으로 됩니다. -->
+</head>
+<body>
+    <h1>🎉 피싱 사이트가 성공적으로 배포되었습니다! 🎉</h1>
+    <p>이 페이지는 GitHub Pages로 호스팅되고 있습니다.</p>
+    <p>이제 Zphisher가 이 주소에서 응답할 준비를 마쳤습니다!</p>
+    <!-- 나중에 여기에 Zphisher의 메인 HTML/CSS 코드를 붙여넣으시면 됩니다. -->
+</body>
+</html>
